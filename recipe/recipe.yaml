@@ -1,5 +1,5 @@
 context:
-  version: "0.4.20"
+  version: "0.4.21"
 
 package:
   name: gflow
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/AndPuQing/gflow/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: f25f821b9f5b1027bc01c34eb84e2175e86513f0842306db833e34d32ed1aec2
+  sha256: e78a217fa9fae797191163315552cb25bbcbfbe0b7d05b23840e08609463c611
 
 build:
   number: 0
